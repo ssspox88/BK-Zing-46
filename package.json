@@ -1,0 +1,1 @@
+{"name":"bk-music-45","version":"4.5.0","private":true,"scripts":{"start":"node app.js"},"engines":{"node":">=20"},"dependencies":{"mp3-api":"https://codeload.github.com/nvhung9/mp3-api/tar.gz/98c67474fed273112f1123ab92df9bbf50d2c365"},"overrides":{"axios":"^1.15.0"}}
